@@ -1,0 +1,318 @@
+/* === Gaya Umum === */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #ffe6f2; /* Latar pink lembut */
+    color: #4a4a4a;
+}
+
+/* === Header === */
+header {
+    background-color: #ffcce0;
+    text-align: center;
+    padding: 1.5rem;
+    box-shadow: 0 4px 8px rgba(255, 105, 180, 0.3);
+}
+
+.judul {
+    font-size: 3rem;
+    color: #ff1493;
+    margin: 0;
+    text-shadow: 2px 2px 5px rgba(255, 105, 180, 0.4);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #d63384;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff1493;
+    text-shadow: 0 0 6px rgba(255, 105, 180, 0.5);
+}
+
+/* === LANDING PAGE / HERO === */
+.hero {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: #ffd6e8;
+    border-radius: 20px;
+    margin: 2rem auto;
+    max-width: 900px;
+    box-shadow: 0 4px 12px rgba(255, 182, 193, 0.4);
+    animation: fadeIn 1s ease;
+}
+
+.hero img {
+    width: 80%;
+    max-width: 600px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(255, 182, 193, 0.4);
+}
+
+.hero h2 {
+    color: #ff1493;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #5a5a5a;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* === Bagian Layanan === */
+.layanan {
+    background-color: #ffd6e8;
+    padding: 2rem;
+    border-radius: 15px;
+    margin: 2rem auto;
+    max-width: 900px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(255, 192, 203, 0.4);
+    animation: fadeIn 1s ease;
+}
+
+.layanan h2 {
+    color: #ff1493;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.layanan-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.layanan-item {
+    background-color: #ffe6ef;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 3px 6px rgba(255, 182, 193, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.layanan-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(255, 105, 180, 0.4);
+}
+
+.layanan-item img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.layanan-item h3 {
+    font-weight: 600;
+    color: #d63384;
+}
+
+/* === LOGIN PAGE === */
+.login-container {
+    background-color: #ffd6e8;
+    padding: 2rem 2.5rem;
+    margin: 5rem auto;
+    max-width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(255, 105, 180, 0.3);
+    text-align: center;
+    animation: fadeIn 1s ease;
+}
+
+.login-container h2 {
+    color: #ff1493;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.login-container form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-container label {
+    align-self: flex-start;
+    margin: 10px 0 5px 0;
+    font-weight: 600;
+    color: #d63384;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ffb6c1;
+    outline: none;
+    font-size: 1rem;
+    background-color: #fff0f6;
+    transition: 0.3s;
+}
+
+.login-container input:focus {
+    border-color: #ff69b4;
+    box-shadow: 0 0 8px rgba(255, 105, 180, 0.3);
+}
+
+.login-container button {
+    width: 100%;
+    background-color: #ff1493;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-container button:hover {
+    background-color: #ff69b4;
+    transform: scale(1.05);
+}
+
+/* === FORMULIR BOOKING (Data Pelanggan) === */
+.formulir {
+    background-color: #ffd6e8;
+    padding: 2rem;
+    border-radius: 20px;
+    margin: 2rem auto;
+    max-width: 600px;
+    box-shadow: 0 4px 12px rgba(255, 105, 180, 0.3);
+    animation: fadeIn 1s ease;
+}
+
+.formulir h2 {
+    text-align: center;
+    color: #ff1493;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: 600;
+    color: #d63384;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ffb6c1;
+    background-color: #fff0f6;
+    outline: none;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #ff69b4;
+    box-shadow: 0 0 6px rgba(255, 105, 180, 0.3);
+}
+
+form button {
+    width: 100%;
+    background-color: #ff1493;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #ff69b4;
+    transform: scale(1.05);
+}
+
+/* === TABEL DATA PELANGGAN === */
+.tabel {
+    background-color: #ffd6e8;
+    padding: 2rem;
+    border-radius: 20px;
+    margin: 2rem auto;
+    max-width: 900px;
+    box-shadow: 0 4px 12px rgba(255, 105, 180, 0.3);
+    animation: fadeIn 1.2s ease;
+}
+
+.tabel h2 {
+    text-align: center;
+    color: #ff1493;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    background-color: #fff0f6;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #f5a6c5;
+}
+
+th {
+    background-color: #ffb6c1;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+    background-color: #ffe6f2;
+}
+
+tr:hover {
+    background-color: #ffd1e0;
+    transition: 0.3s;
+}
+
+/* === Footer === */
+footer {
+    background-color: #ffcce0;
+    text-align: center;
+    padding: 1rem;
+    color: #d63384;
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-top: 40px;
+    box-shadow: 0 -3px 8px rgba(255, 182, 193, 0.3);
+}
+
+/* === Animasi === */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
